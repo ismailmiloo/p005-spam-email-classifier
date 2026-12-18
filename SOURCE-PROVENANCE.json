@@ -1,0 +1,59 @@
+{
+  "project_id": "P005",
+  "source_files": [
+    {
+      "source_path": "Agent-Learning-Lab/mail-learning/spam.py",
+      "packaged_path": "spam.py",
+      "sha256": "0074ff8b348f1a4c73b973c2f0e2438c174968190e96a41bd4c9c6079e4ac700",
+      "canonical_acceptance_hash_match": true,
+      "review_hash_match": true
+    },
+    {
+      "source_path": "Agent-Learning-Lab/mail-learning/test_spam.py",
+      "packaged_path": "test_spam.py",
+      "sha256": "5152d35d54b212fcc6a43a29e2114bcb3f2400635c76faf5e29df0c19d56a421",
+      "canonical_acceptance_hash_match": true,
+      "review_hash_match": true
+    },
+    {
+      "source_path": "Agent-Learning-Lab/mail-learning/mail-fixture.json",
+      "packaged_path": "mail-fixture.json",
+      "sha256": "9d0455955d78b916bf1a79c1b1768efb125bc851cdbea8ca70af69d41fc354f5",
+      "canonical_acceptance_hash_match": true,
+      "review_hash_match": false
+    }
+  ],
+  "original_criteria": {
+    "method": "Train spam classifier with train/test isolation and inspect false positives",
+    "metric": "macro F1 and false-positive rate",
+    "threshold_policy": "Exact deterministic invariants must pass; empirical task threshold and frozen held-out oracle must be approved before training/evaluation, not chosen after results.",
+    "test_ids": [
+      "spam-unit",
+      "spam-train",
+      "spam-evaluate",
+      "spam-predict"
+    ],
+    "registry_status": "PASS",
+    "accepted_scope": "Actual multinomial naive Bayes training; six held-out synthetic emails, not production accuracy.",
+    "acceptance_receipt": "research/seven-point-closeout-20261106/results/H-learning/batch-v3/acceptance.json",
+    "receipt_execution_this_review": "NOT_RUN",
+    "receipt_kind": "new_original_implementation",
+    "current_inspected_hash_matches": 2,
+    "current_inspected_hash_mismatches": []
+  },
+  "canonical_acceptance": {
+    "status": "PASS",
+    "test_ids": [
+      "spam-unit",
+      "spam-train",
+      "spam-evaluate",
+      "spam-predict"
+    ],
+    "scope": "Actual multinomial naive Bayes training; six held-out synthetic emails, not production accuracy."
+  },
+  "production_changes": "NONE; source, original tests and selected fictional fixture are byte-identical",
+  "rights": "MIT (house instrument written verbatim from the source README declaration); owned synthetic fixtures CC0-1.0",
+  "retained_notices": [],
+  "shared_dependency": null,
+  "fixture_evidence": "Known retained synthetic fixture, not fresh independent generalization evidence"
+}

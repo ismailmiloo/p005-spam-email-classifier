@@ -1,0 +1,7 @@
+{
+  "python": "3.14.9 verified",
+  "dependencies": "Python standard library only",
+  "install_required": false,
+  "network_required": false,
+  "test_cwd": "."
+}

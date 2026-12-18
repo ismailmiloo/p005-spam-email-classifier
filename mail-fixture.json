@@ -1,0 +1,25 @@
+{
+ "provenance":"Original hand-authored synthetic English messages; fictional, not actual email. Frozen train/test split before implementation. CC0 fixture dedication.",
+ "train":[
+ {"id":"tr1","label":"spam","text":"claim free cash prize now"},
+ {"id":"tr2","label":"spam","text":"win cash reward click offer"},
+ {"id":"tr3","label":"spam","text":"exclusive free prize claim winner"},
+ {"id":"tr4","label":"spam","text":"buy cheap pills special offer"},
+ {"id":"tr5","label":"spam","text":"urgent winner claim cash reward"},
+ {"id":"tr6","label":"spam","text":"click free offer win prize"},
+ {"id":"tr7","label":"ham","text":"project meeting agenda tomorrow"},
+ {"id":"tr8","label":"ham","text":"please review project report attached"},
+ {"id":"tr9","label":"ham","text":"team lunch meeting friday"},
+ {"id":"tr10","label":"ham","text":"library book return reminder"},
+ {"id":"tr11","label":"ham","text":"project review schedule team update"},
+ {"id":"tr12","label":"ham","text":"please send report tomorrow"}
+ ],
+ "test":[
+ {"id":"te1","label":"spam","text":"free cash reward offer"},
+ {"id":"te2","label":"spam","text":"winner claim your prize"},
+ {"id":"te3","label":"spam","text":"click cheap pills offer"},
+ {"id":"te4","label":"ham","text":"review meeting report tomorrow"},
+ {"id":"te5","label":"ham","text":"team project update quasarholdout"},
+ {"id":"te6","label":"ham","text":"library return book please"}
+ ]
+}
